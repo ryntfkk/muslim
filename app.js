@@ -2,18 +2,10 @@
   'use strict';
 
   const products = {
+    fajr: {"name":"The Man of Fajr Tee","color":"Black charcoal / Ivory front print","image":"assets/man-of-fajr-tee.png","description":"MAN OF FAJR. A black-charcoal unisex tee with compact ivory serif lettering, a crescent crest, handwritten detail and matching shoulder and sleeve accents. A reminder to begin your day with prayer.","conceptNote":"Original design concept. Final details and availability will be shared on our marketplaces.","links":{}},
     faith: {"name":"The Faith Tee","color":"Solid black / Stone grey and crimson front print","image":"assets/faith-tee.png","description":"Let faith guide your strength, not your ego. A solid-black unisex tee with a sculptural winged figure holding a rifle, textured crimson lettering and a restrained brush accent. A reminder to let faith and self-control guide your strength.","conceptNote":"Original slogan, not a Quran or hadith quotation. Symbolic artwork and front-print garment concept; final details and availability will be shared on our marketplaces.","links":{}},
     adl: {"name":"The Adl Tee","color":"Washed black / Antique metal and crimson front print","image":"assets/adl-tee.png","description":"“Woe to the defrauders!” — Al-Mutaffifin 83:1. A washed-black unisex tee with an engraved balance, a grain sack and a red cord manipulating the scale. A reminder to uphold honesty in trade.","conceptNote":"English translation: Dr. Mustafa Khattab, The Clear Quran. Front-print garment concept; final details and availability will be shared on our marketplaces.","links":{}},
-    dunya: {"name":"The Dunya Tee","color":"Solid black / Graphite and textured gold front print","image":"assets/dunya-tee.png","description":"DUNYA IS NOT THE DESTINATION. A solid-black unisex tee with realistic grayscale hands, amber beads, gold details, and a textured champagne headline. An original reminder to look beyond the temporary.","conceptNote":"Original slogan, not a Quran or hadith quotation. Front-print garment concept; final details and availability will be shared on our marketplaces.","links":{}},
     umar: {"name":"The Umar Tee","color":"Solid black / White Arabic neckline and crimson side print","image":"assets/umar-white-neck-tee.png","description":"A solid-black unisex tee with عمر بن الخطاب (Umar ibn al-Khattab) in white Arabic lettering following the neckline. An ivory horseman with a flowing crimson cloak wraps around the lower side, with THE CONQUEROR OF EMPIRES lettering beneath.","conceptNote":"Garment design concept with an artistic horseman illustration. Final details and availability will be shared on our marketplaces.","links":{}},
-    steadfast: {
-      "name": "The Steadfast Tee",
-      "color": "Solid black / Stone grey and gold graphic",
-      "image": "assets/steadfast-tee.png",
-      "description": "“So do not weaken and do not grieve” — an excerpt from Surah Ali ’Imran 3:139. A solid-black unisex tee with a weathered stone column, a fine gold fracture, and compact off-white typography. A reminder to remain steadfast through difficult days.",
-      "conceptNote": "Excerpt from the English translation by Sahih International. A garment design concept; final details and availability will be shared on our marketplaces.",
-      "links": {}
-},
     relief: {
       name: 'The Relief Feather Tee',
       color: 'Washed black / Graphite and gold graphic',

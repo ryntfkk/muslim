@@ -2,6 +2,7 @@
   'use strict';
 
   const products = {
+    faithoverfear: {"name":"The Faith Over Fear Longsleeve","color":"White / Black and grey chest print","image":"assets/faith-over-fear-longsleeve.png","description":"Faith over fear. Allah is in control. A white unisex long-sleeve tee with handwritten lettering, crossed-out grey FEAR and a delicate hanging crescent. A quiet reminder to lead with faith.","conceptNote":"Original reminder, not a Quran or hadith quotation. Garment design concept; availability will be shared on our marketplaces.","links":{}},
     fajr: {"name":"The Man of Fajr Tee","color":"Black charcoal / Ivory front print","image":"assets/man-of-fajr-tee.png","description":"MAN OF FAJR. A black-charcoal unisex tee with compact ivory serif lettering, a crescent crest, handwritten detail and matching shoulder and sleeve accents. A reminder to begin your day with prayer.","conceptNote":"Original design concept. Final details and availability will be shared on our marketplaces.","links":{}},
     faith: {"name":"The Faith Tee","color":"Solid black / Stone grey and crimson front print","image":"assets/faith-tee.png","description":"Let faith guide your strength, not your ego. A solid-black unisex tee with a sculptural winged figure holding a rifle, textured crimson lettering and a restrained brush accent. A reminder to let faith and self-control guide your strength.","conceptNote":"Original slogan, not a Quran or hadith quotation. Symbolic artwork and front-print garment concept; final details and availability will be shared on our marketplaces.","links":{}},
     adl: {"name":"The Adl Tee","color":"Washed black / Antique metal and crimson front print","image":"assets/adl-tee.png","description":"“Woe to the defrauders!” — Al-Mutaffifin 83:1. A washed-black unisex tee with an engraved balance, a grain sack and a red cord manipulating the scale. A reminder to uphold honesty in trade.","conceptNote":"English translation: Dr. Mustafa Khattab, The Clear Quran. Front-print garment concept; final details and availability will be shared on our marketplaces.","links":{}},
@@ -121,9 +122,13 @@
     },
     asr: {
       name: 'The Asr Tee',
-      color: 'Washed black / Graphite print and gold detail',
-      image: 'assets/asr-tee-techwear.png',
-      description: '“By time, indeed mankind is in loss, except for those who believe” — Al-\'Asr 103:1-3. A unisex washed-black tee with a cropped, faceless Arab sculpture in graphite halftone. An angular stencil headline, monospaced reminder, and fine technical marks form a compact industrial graphic, finished with a small warm-gold reference.',
+      color: 'Washed black / Engraved print and gold sand',
+      image: 'assets/asr-tee-editorial.png',
+      gallery: [
+        {src: 'assets/asr-tee-editorial.png', label: 'Belakang', alt: 'The Asr Tee back with engraved hourglass and reminder', caption: 'Belakang — By time'},
+        {src: 'assets/asr-tee-editorial-front.png', label: 'Depan', alt: 'The Asr Tee front with small hourglass on wearer right chest', caption: 'Depan — jam pasir di dada kanan'}
+      ],
+      description: '“By time, indeed mankind is in loss, except for those who believe” — Al-\'Asr 103:1-3. A washed-black unisex tee with a tilted engraved hourglass and gold sand, paired with narrow, textured editorial lettering on the back and a small matching hourglass on the right chest.',
       conceptNote: 'Shortened English wording based on Al-‘Asr 103:1–3. A garment design concept; final details and availability will be shared on our marketplaces.',
       links: {},
     },

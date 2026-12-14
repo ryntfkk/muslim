@@ -2,6 +2,14 @@
   'use strict';
 
   const products = {
+    aliimran: {
+      name: 'The Ali Imran Tee',
+      color: 'Solid black / Ivory and gold front print',
+      image: 'assets/ali-imran-tee.webp',
+      description: '“If Allah helps you, none can defeat you.” A lone gold pawn faces three ivory chess pieces above a handwritten reminder from Ali Imran 3:160.',
+      conceptNote: 'Front print with an English excerpt from Ali Imran 3:160. Check our marketplaces for availability.',
+      links: {},
+    },
     intellect: {"name":"The Intellect Tee","color":"Solid black / Ivory and graphite typography","image":"assets/intellect-tee-back.png","gallery":[{"src":"assets/intellect-tee-back.png","label":"Belakang","alt":"Black tee back with circular Arabic typography and outlined Aql logo","caption":"Belakang — Intellect is power"},{"src":"assets/intellect-tee-front.png","label":"Depan","alt":"Black tee front with small outlined Aql logo on left chest","caption":"Depan — logo Aql di dada kiri"}],"description":"Intellect is power. Wisdom is strength. A solid-black unisex tee with concentric Arabic typography on the back and a compact outlined Aql logo on the left chest.","conceptNote":"Garment design concept. Original English reminder, not a Quran or hadith quotation. Final details and availability on our marketplaces.","links":{}},
     sabrwarrior: {"name":"The Sabr Warrior Tee","color":"White / Black ink and crimson front print","image":"assets/sabr-warrior-white-tee-v4.png","description":"The strongest weapon is patience. A white unisex tee with expressive Arabic Sabr calligraphy, an ink warrior illustration and a slim crimson banner. A reminder of strength through patience.","conceptNote":"Original reminder, not a Quran or hadith quotation. Garment design concept; final availability and ordering on our marketplaces.","links":{}},
     faithoverfear: {"name":"The Faith Over Fear Longsleeve","color":"White / Black and grey chest print","image":"assets/faith-over-fear-longsleeve.png","description":"Faith over fear. Allah is in control. A white unisex long-sleeve tee with handwritten lettering, crossed-out grey FEAR and a delicate hanging crescent. A quiet reminder to lead with faith.","conceptNote":"Original reminder, not a Quran or hadith quotation. Garment design concept; availability will be shared on our marketplaces.","links":{}},

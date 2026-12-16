@@ -392,3 +392,12 @@ dialog::backdrop { background: #000b; backdrop-filter: blur(7px); }
 
 /* Keep the approved Faith Tee photograph and its natural framing intact. */
 #faith-tee .product-image-button img { mix-blend-mode: normal; }
+
+/* Frame the portrait photograph without changing the artwork. */
+#ali-imran-tee .product-image-button img,
+#product-dialog[data-product="aliimran"] .product-image-frame > img {
+  object-fit: cover;
+  object-position: center 52%;
+  mix-blend-mode: normal;
+}
+#product-dialog[data-product="aliimran"] .product-image-frame { height: auto; aspect-ratio: 1; }

@@ -5,8 +5,8 @@
     aliimran: {
       name: 'The Ali Imran Tee',
       color: 'Solid black / Ivory and gold front print',
-      image: 'assets/ali-imran-tee.webp',
-      description: '“If Allah helps you, none can defeat you.” A lone gold pawn faces three ivory chess pieces above a handwritten reminder from Ali Imran 3:160.',
+      image: 'assets/ali-imran-radiance-v3.jpg',
+      description: '“If Allah helps you, none can defeat you.” Golden rays fan out behind a lone pawn facing three ivory chess pieces. A handwritten reminder from Ali Imran 3:160 sits below.',
       conceptNote: 'Front print with an English excerpt from Ali Imran 3:160. Check our marketplaces for availability.',
       links: {},
     },
